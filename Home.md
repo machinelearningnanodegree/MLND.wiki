@@ -2,8 +2,8 @@
 
 Hi there! It looks like you're new here. This document is meant to act as a comprehensive tour of our team, so you can jump right in with everyone right away.
 
-Please have a look at our [community guidelines](https://docs.google.com/document/d/1DdxnSQpQf6MkGRM9nGoFJ50ceV_NDry6NkayXzO2pCY/edit#) when you have a chance.
-Also have a look at the [tips and tricks](https://docs.google.com/document/d/1r8H-1FLGPsoYwrXw1vpHZxPl5DILZAbq-eucm9pd95Y/edit?usp=sharing) compiled by previous students.
+Please have a look at our [community guidelines](https://github.com/machinelearningnanodegree/MLND/wiki/Community-Guidelines) when you have a chance.
+Also have a look at the [tips and tricks](https://github.com/machinelearningnanodegree/MLND/wiki/Tips-and-Tricks) compiled by previous students.
 
 The Team Admins are:
 - Devon (@geekman2)
