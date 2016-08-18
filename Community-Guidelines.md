@@ -17,7 +17,7 @@ These are all things we strongly believe in and hope you do too.
 ### A few things to consider
 - Everyone in the MLND comes from different backgrounds, education, family (married, kids, single, student, retired), so please don’t make assumptions about others and be kind and respectful to everyone
 - Disagreeing is OK! And in fact it’s encouraged. We want productive discussions so we can all learn and get different perspectives. Just be polite and respectful
-- Should you at any time use the term optimize or any of it's variants, be sure to enclose it in asterisks\*, so it is bolded. You'll feel like part of the gang in no time!
+- Should you at any time use the term **optimize** or any of it's variants, be sure to enclose it in asterisks\*, so it is bolded. You'll feel like part of the gang in no time!
 - Should the need arise (as it so often does) to say something sarcastic, use official sarcasm punctuation (~!) at the end
 - Direct Messaging is available, but we really like the community space, so please consider if your conversation could be public in #general, we’d love to join in and discuss! Community takes public participation, so please consider braving the waters, we won’t bite!
 
