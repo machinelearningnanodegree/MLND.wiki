@@ -86,6 +86,7 @@ Excellent Material on how to [organize your data-science project](http://journal
 
 ## Textbooks
 ### Machine Learning
+- [*Deep Learning*](http://www.deeplearningbook.org/), Ian Goodfellow and Yoshua Bengio and Aaron Courville
 - *Introduction to Statistical Learning*, Gareth James, Daniela Witten, Trevor Hastie and Robert Tibshirani, available for free [here](http://www-bcf.usc.edu/~gareth/ISL/)
     - Intended as companion piece to Elements of Statistical Learning, Hastie, Tibshirani, Friedman
     - Read Intro first. Even if you have a PhD in statistics.
@@ -111,6 +112,7 @@ Excellent Material on how to [organize your data-science project](http://journal
 - *Linear Algebra Done Wrong*, Treil 
 - *Linearity, Symmetry, and Prediction in the Hydrogen Atom*, Singer 
 - *Pearls in Graph Theory*, Hartsfield, Ringel
+- [*Convex Optimization*](https://web.stanford.edu/~boyd/cvxbook/), Stephen Boyd and Lieven Vandenberghe
 
 ### Python and Programming
 - *A Guide to Numpy*, Travis Oliphant free [here](http://web.mit.edu/dvp/Public/numpybook.pdf)
@@ -164,3 +166,4 @@ Please add your name below if you added material to this document.
 - Bharat Ramanathan
 - Joshua Cook
 - Gilad Gressel
+- David Timm
