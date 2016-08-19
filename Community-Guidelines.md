@@ -5,14 +5,14 @@ Hey folks, thanks for stopping by to read these guidelines.  We wrote these in o
 These are all things we strongly believe in and hope you do too.
 
 ## We are a community of learners
-- If someone asks for help, _teach them to fish_.   The person should have already watched the video, and Googled a bit, so assume they’ve tried and are stuck.  You can start by asking “tell me what you do understand, and at what part you’re getting stuck.”  Then work from there
-- Do not give out code related to projects
+- If someone asks for help, _teach them to fish_.   The person should have already watched the video, and Googled a bit, so assume they’ve tried and are stuck.  You can start by saying, “tell me what you do understand, and at what part you’re getting stuck.”  Then work from there
+- Please do not give out code related to projects as this violate Udacity's honor code.
 
 ## Slack Etiquette
 - Do not use the @channel tag.  It notifies everyone, and it’s never appropriate.  Unfortunately we cannot disable this
 - Using @here is totally ok
 - Please keep discussions in the correct channels.  This may seem a little strange at first, having two simultaneous conversations with the same people in two separate channels, but the reality is that it helps people’s ideas be heard.  The chat moves quickly, if we have multiple topics in one channel, it’s very difficult to discuss anything
-- If you are discussing something, and someone suggests you move to one of the other channels, it’s probably a good idea
+- If you are discussing something, and someone suggests you move to one of the other channels, it’s probably a good idea, don't worry most of the time we all follow each other into other channels.
 
 ### A few things to consider
 - Everyone in the MLND comes from different backgrounds, education, family (married, kids, single, student, retired), so please don’t make assumptions about others and be kind and respectful to everyone
