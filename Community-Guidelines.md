@@ -6,7 +6,7 @@ These are all things we strongly believe in and hope you do too.
 
 ## We are a community of learners
 - If someone asks for help, _teach them to fish_.   The person should have already watched the video, and Googled a bit, so assume they’ve tried and are stuck.  You can start by saying, “tell me what you do understand, and at what part you’re getting stuck.”  Then work from there
-- Please do not give out code related to projects as this violate Udacity's honor code.
+- Please do not give out code related to projects as this violates Udacity's honor code.
 
 ## Slack Etiquette
 - Do not use the @channel tag.  It notifies everyone, and it’s never appropriate.  Unfortunately we cannot disable this
