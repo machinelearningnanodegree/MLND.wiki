@@ -94,6 +94,7 @@ Excellent Material on how to [organize your data-science project](http://journal
 - *Artificial Intelligence*, Stuart Russell and Peter Norvig, website [here](http://aima.cs.berkeley.edu/)
 - *Linear Algebra Review and Reference*, Zico Kolter [here](http://cs229.stanford.edu/section/cs229-linalg.pdf)
 - *Stanford CS 229 course*, Machine Learning, [here](http://cs229.stanford.edu/materials.html)
+- *Python Implementation of CS 229* [here](http://www.johnwittenauer.net/machine-learning-exercises-in-python-part-1/)
 - *Machine Learning for Audio, Image, and Video Analysis*, Camastra, Vinciarelli 
 - *Pattern Recognition and Machine Learning*, Bishop 
 - *Python 3 Text Processing with NLTK 3 Cookbook*, Perkins 
