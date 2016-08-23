@@ -2,7 +2,7 @@
 This page maintains a list of regular events initiated by the students in the MLND slack team. If you'd like your event listed here, please request it in **#to_admin**
 
 
-## Bi-Weekly Readings:
+## Bi-Weekly ML Paper Readings:
 Every week or two, we organize a reading of a ML article.  The article is suggested by a member who would like to present it, and everyone reads it ahead of time.  Then a discussion takes place during a set time using a live video chat program.  
 Please stop by **#mlreads** to learn about the latest paper.  
 **We just finished reading : http://karpathy.github.io/2016/05/31/rl/**  
