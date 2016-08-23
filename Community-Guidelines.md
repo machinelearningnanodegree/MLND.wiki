@@ -13,6 +13,7 @@ These are all things we strongly believe in and hope you do too.
 - Using @here is totally ok
 - Please keep discussions in the correct channels.  This may seem a little strange at first, having two simultaneous conversations with the same people in two separate channels, but the reality is that it helps people’s ideas be heard.  The chat moves quickly, if we have multiple topics in one channel, it’s very difficult to discuss anything
 - If you are discussing something, and someone suggests you move to one of the other channels, it’s probably a good idea, don't worry most of the time we all follow each other into other channels.
+- Please refrain from using any swear or cuss words.
 
 ### A few things to consider
 - Everyone in the MLND comes from different backgrounds, education, family (married, kids, single, student, retired), so please don’t make assumptions about others and be kind and respectful to everyone
