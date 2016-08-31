@@ -12,7 +12,7 @@ We have an open Doodle poll for the best time to have our meetup:
 
 ## Linear Algebra Math Class
 Feel like you really wish you knew more linear algebra?  You are in luck!  
-Head over to mit_1806 and join us for a weekly math session.  We will be following MIT 18.06 Linear Algebra, Spring 2005.   
+Head over to #mit_1806 and join us for a weekly math session.  We will be following MIT 18.06 Linear Algebra, Spring 2005.   
 @joshuacook is leading this adventure, he has taken many linear algebra courses, and is a numpy expert, so we are lucky to have him!
 
 **check out our github for the course: https://github.com/machinelearningnanodegree/mit_1806**
