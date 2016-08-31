@@ -9,6 +9,7 @@ These are all things we strongly believe in and hope you do too.
 - Please do not give out code related to projects as this violates Udacity's honor code.
 
 ## Slack Etiquette
+- Direct Messaging is available, but we really like the community space, so please consider if your conversation could be public in #general, we’d love to join in and discuss! Community takes public participation, so please consider braving the waters, we won’t bite!
 - Do not use the @channel tag.  It notifies everyone, and it’s never appropriate.  Unfortunately we cannot disable this
 - Using @here is totally ok
 - Please keep discussions in the correct channels.  This may seem a little strange at first, having two simultaneous conversations with the same people in two separate channels, but the reality is that it helps people’s ideas be heard.  The chat moves quickly, if we have multiple topics in one channel, it’s very difficult to discuss anything
@@ -20,7 +21,7 @@ These are all things we strongly believe in and hope you do too.
 - Disagreeing is OK! And in fact it’s encouraged. We want productive discussions so we can all learn and get different perspectives. Just be polite and respectful
 - Should you at any time use the term **optimize** or any of it's variants, be sure to enclose it in asterisks\*, so it is bolded. You'll feel like part of the gang in no time!
 - Should the need arise (as it so often does) to say something sarcastic, use official sarcasm punctuation `~.` for dry sarcasm. `~!` for enthusiastic sarcasm. And `~?` for sarcastic/rhetorical questions
-- Direct Messaging is available, but we really like the community space, so please consider if your conversation could be public in #general, we’d love to join in and discuss! Community takes public participation, so please consider braving the waters, we won’t bite!
+
 
 ## Channels
 - We have a fair amount of channels.  Join the ones you are interested in. Every channel has a purpose and description. If you think we need a new channel, suggest it in #general; if there is a good response, you should request it in \#to_admin
