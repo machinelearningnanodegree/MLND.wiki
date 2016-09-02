@@ -15,8 +15,6 @@ The Team Admins are:
 
 Please understand we are students just like you! 
 
-We are inviting you to join us and actively contribute (or happily lurk, your choice of course, but we prefer participation).
-
 If you have any questions, comments or concerns about Slack team, or just about how something works feel free to ping us either individually or in `#to_admin`, one of us is active almost 24/7
 
 Some Slack tips:
