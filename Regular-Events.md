@@ -10,7 +10,9 @@ Please stop by **#mlreads** to learn about the latest paper.
 and **http://www.paulineroseclance.com/pdf/ip_high_achieving_women.pdf**
 
 
-We have an open Doodle poll for the best time to have our meetup: The meetup will be on **http://www.timeanddate.com/worldclock/fixedtime.html?iso=20160903T0700&p1=202&msg=Imposter%20Syndrome%20Discussion&fromtheme=generic**
+We have an open Doodle poll for the best time to have our meetup: doodle closed, result below
+
+**http://www.timeanddate.com/worldclock/fixedtime.html?iso=20160903T0700&p1=202&msg=Imposter%20Syndrome%20Discussion&fromtheme=generic**
 
 
 ## Linear Algebra Math Class
