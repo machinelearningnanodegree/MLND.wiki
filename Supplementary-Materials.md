@@ -13,7 +13,7 @@ If you have a resource you would like to share with the group, bring it to the a
 ### Machine Learning
 - [*Deep Learning*](http://www.deeplearningbook.org/), Ian Goodfellow and Yoshua Bengio and Aaron Courville
 - *Introduction to Statistical Learning*, Gareth James, Daniela Witten, Trevor Hastie and Robert Tibshirani, available for free [here](http://www-bcf.usc.edu/~gareth/ISL/)
-    - Intended as companion piece to Elements of Statistical Learning, Hastie, Tibshirani, Friedman
+    - Intended as companion piece to *Elements of Statistical Learning*, Hastie, Tibshirani, Friedman
     - Read Intro first. Even if you have a PhD in statistics.
 - *Machine Learning*, Tom Mitchell website [here](http://www.cs.cmu.edu/~tom/mlbook.html)
 - *Artificial Intelligence*, Stuart Russell and Peter Norvig, website [here](http://aima.cs.berkeley.edu/)
