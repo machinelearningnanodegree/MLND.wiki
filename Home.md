@@ -13,6 +13,7 @@ The Team Admins are:
 - Joshua (@joshuacook)
 - David (@dtimm)
 
+Please understand we are students just like you! David has graduated, but is still hanging out because our slack team is _so_ much fun :)
 If you have any questions about Slack team, or how something works feel free to ping us either individually or in `#to_admin`, one of us is active almost 24/7
 
 Some Slack tips:
