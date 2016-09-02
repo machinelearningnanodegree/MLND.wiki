@@ -9,7 +9,7 @@ If you have a resource you would like to share with the group, bring it to the a
 - [Jake Vanderplas](https://jakevdp.github.io/)
 - [RedBlobGames](http://www.redblobgames.com/)
 
-## Textbooks
+## Textbooks and Links
 ### Machine Learning
 - [*Deep Learning*](http://www.deeplearningbook.org/), Ian Goodfellow and Yoshua Bengio and Aaron Courville
 - *Introduction to Statistical Learning*, Gareth James, Daniela Witten, Trevor Hastie and Robert Tibshirani, available for free [here](http://www-bcf.usc.edu/~gareth/ISL/)
@@ -24,6 +24,14 @@ If you have a resource you would like to share with the group, bring it to the a
 - *Pattern Recognition and Machine Learning*, Bishop 
 - *Python 3 Text Processing with NLTK 3 Cookbook*, Perkins 
 - *Thoughtful Machine Learning*, Kirk
+- http://machinelearningmastery.com/tactics-to-combat-imbalanced-classes-in-your-machine-learning-dataset/
+- http://machinelearningmastery.com/rescaling-data-for-machine-learning-in-python-with-scikit-learn/
+- http://sebastianraschka.com/faq/docs/when-to-standardize.html
+- http://www.statsoft.com/textbook/k-nearest-neighbors
+- https://www.analyticsvidhya.com/blog/2014/10/introduction-k-neighbours-algorithm-clustering/
+- https://www.analyticsvidhya.com/blog/2015/09/naive-bayes-explained/
+- http://stackoverflow.com/questions/29438265/stratified-train-test-split-in-scikit-learn
+- https://medium.com/@ageitgey
 
 ### Mathematics
 - [A free source for math textbooks](http://aimath.org/textbooks/)
