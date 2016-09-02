@@ -13,8 +13,11 @@ The Team Admins are:
 - Joshua (@joshuacook)
 - David (@dtimm)
 
-Please understand we are students just like you! David has graduated, but is still hanging out because our slack team is _so_ much fun :)
-If you have any questions about Slack team, or how something works feel free to ping us either individually or in `#to_admin`, one of us is active almost 24/7
+Please understand we are students just like you! 
+
+We are inviting you to join us and actively contribute (or happily lurk, your choice of course, but we prefer participation).
+
+If you have any questions, comments or concerns about Slack team, or just about how something works feel free to ping us either individually or in `#to_admin`, one of us is active almost 24/7
 
 Some Slack tips:
 - You can write single-line code in a message by wrapping it in backticks \` , and multi-line code with three, like this \```
