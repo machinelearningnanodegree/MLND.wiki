@@ -6,7 +6,7 @@ This page maintains a list of regular events initiated by the students in the ML
 Every week or two, we organize a reading of a ML article.  The article is suggested by a member who would like to present it, and everyone reads it ahead of time.  Then a discussion takes place during a set time using a live video chat program.  
 Please stop by **#mlreads** to learn about the latest paper.  
 **We just finished reading : http://karpathy.github.io/2016/05/31/rl/**  
-**We are now going to be reading :**https://medium.com/@aliciatweet/overcoming-impostor-syndrome-bdae04e46ec5#.w1n428gyd**
+**We are now going to be reading : https://medium.com/@aliciatweet/overcoming-impostor-syndrome-bdae04e46ec5#.w1n428gyd**
 and **http://www.paulineroseclance.com/pdf/ip_high_achieving_women.pdf**
 
 
