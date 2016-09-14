@@ -16,7 +16,9 @@ Machine learning is an ocean in itself, you can't be ready for everything it has
 **This is true for any job in any field.**
 
 ##Q: Will I be able to get a job in ML, after completing this nanodegree?
-**@giladgressel**:  This is a very hard question to definitively answer.  It depends on a lot of things, mostly _you_.  If you are willing to work very hard and hustle, and live or are able to re-locate to an area that has jobs you want, I'd say yes.  More on this later.
+**@giladgressel**:  This is a very hard question to definitively answer.  It depends on a lot of things, mostly _you_.  If you are willing to work very hard and hustle, and live or are able to re-locate to an area that has jobs you want, I'd say yes. 
+
+I'll update this more later when I have more, time, but there are a number of factors involved here, it's not an easy question with an easy answer.
 
 ##Q:  Have Graduates from this program received jobs in the field of ML?
 **@giladgressel**:  I think the answer is yes, but I don't know how many or what kinds of jobs.  Will update as we get more reports
