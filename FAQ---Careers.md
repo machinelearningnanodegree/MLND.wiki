@@ -11,7 +11,8 @@ You need to be a student that is inquisitive and willing to work hard and resear
 
 It **will** give you an overview of the landscape of machine learning and it **will** have you practice in depth on one particular project (your capstone). 
 
-Machine learning is an ocean in itself, you can't be ready for everything it has to offer.  When you get to a new job, you will be expected to specialize in the task at hand, and that will require research and work.  Don't expect to know everything before you start.  And 
+Machine learning is an ocean in itself, you can't be ready for everything it has to offer.  When you get to a new job, you will be expected to specialize in the task at hand, and that will require research and work.  Don't expect to know everything before you start.
+
 **This is true for any job in any field**
 
 
