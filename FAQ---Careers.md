@@ -1,4 +1,23 @@
 #FAQ - Careers
+
+Questions are asked by **you** (students) and answered by students with professional work experience
+
+##Q: What's to know about finding a job?
+
+**Gilad [@giladgressel]** : Finding a job is a multi-faceted process.  There are a number of steps involved
+
+1. Write you resume, linkedin, github profiles.
+
+2. Network network network
+
+3. Got an interview?  Great, now get _ready_ for it!
+
+### **Interview preparation is a must**
+
+**Maxime [@m_leclerc]** : Udacity's Technical Interview is great and gives unlimited credits to practice interviews on [pramp.com](pramp.com). In addition, you get additional ML interview videos in the MLND. For me the book [Programming Interviews Exposed: Secrets to Landing Your Next Job](http://amazon.com/dp/B008SGNJOW) got me most of my jobs. It's a good complement to Udacity's material and walks you through from day 1 writing your resume all the way to negotiating your salary when you get an offer. I think that if you're going to do any coding in your job even if you apply for a ML position it's better to be prepared for coding interviews.
+
+**Kunal [@kyadwadkar]** : Another popular book has been [Cracking the Code](https://goo.gl/UErJAX). The book has good medium/hard difficultly level problems.
+
 ##Q: Do you think that by finishing the Machine Learning Nanodegree (MLND) the student will be fully prepared for the job?
 
 **Gilad [@giladgressel]**:  No, honestly I don't.  But - I also don't think a student with a PHD would be fully prepared for the job either.  I don't believe that school educates you for how to do a job, schools teach you the _skills_ that you need to learn how to do your job.  Any job that you start will have a learning curve, and you will have to learn at the job.  Definitely prior experiences will help and guide this, but you will still have to learn at that job.
@@ -25,19 +44,3 @@ I'll update this more later when I have more, time, but there are a number of fa
 
 ##Q:  What kinds of jobs have ND+ graduates received?
 **Gilad [@giladgressel]**:  Same as above for now.
-
-##Q: What's to know about finding a job?
-
-**Gilad [@giladgressel]** : Finding a job is a multi-faceted process.  There are a number of steps involved
-
-1. Write you resume, linkedin, github profiles.
-
-2. Network network network
-
-3. Got an interview?  Great, now get _ready_ for it!
-
-### **Interview preparation is a must**
-
-**Maxime [@m_leclerc]** : Udacity's Technical Interview is great and gives unlimited credits to practice interviews on [pramp.com](pramp.com). In addition, you get additional ML interview videos in the MLND. For me the book [Programming Interviews Exposed: Secrets to Landing Your Next Job](http://amazon.com/dp/B008SGNJOW) got me most of my jobs. It's a good complement to Udacity's material and walks you through from day 1 writing your resume all the way to negotiating your salary when you get an offer. I think that if you're going to do any coding in your job even if you apply for a ML position it's better to be prepared for coding interviews.
-
-**Kunal [@kyadwadkar]** : Another popular book has been [Cracking the Code](https://goo.gl/UErJAX). The book has good medium/hard difficultly level problems.
