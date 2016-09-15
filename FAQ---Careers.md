@@ -12,7 +12,7 @@ Questions are asked by **you** (students) and answered by students with professi
 
 3. Got an interview?  Great, now get _ready_ for it!
 
-### **Interview preparation is a must**
+### **Interview preparation is a must!**
 
 **Maxime [@m_leclerc]** : Udacity's Technical Interview is great and gives unlimited credits to practice interviews on [pramp.com](pramp.com). In addition, you get additional ML interview videos in the MLND. For me the book [Programming Interviews Exposed: Secrets to Landing Your Next Job](http://amazon.com/dp/B008SGNJOW) got me most of my jobs. It's a good complement to Udacity's material and walks you through from day 1 writing your resume all the way to negotiating your salary when you get an offer. I think that if you're going to do any coding in your job even if you apply for a ML position it's better to be prepared for coding interviews.
 
