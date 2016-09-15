@@ -26,8 +26,14 @@ I'll update this more later when I have more, time, but there are a number of fa
 ##Q:  What kinds of jobs have ND+ graduates received?
 **Gilad [@giladgressel]**:  Same as above for now.
 
-##Q: Ok, let's say we do get a job interview, how should we prepare?
+##Q: What's to know about finding a job?
 
-**Maxime [@m_leclerc]** : Interview preparation is a must. Udacity's Technical Interview is great and gives unlimited credits to practice interviews on [pramp.com](pramp.com). In addition, you get additional ML interview videos in the MLND. For me [this](http://amazon.com/dp/B008SGNJOW) got me most of my jobs. It's a good complement to Udacity's material and walks you through from day 1 writing your resume all the way to negotiating your salary when you get an offer. I think that if you're going to do any coding in your job even if you apply for a ML position it's better to be prepared for coding interviews.
+**Gilad [@giladgressel]** : Finding a job is a multi-faceted process.  There are a number of steps involved
+1. write you resume, linkedin, github profiles.
+2. network network network
+3. got an interview?  Great, now get _read_
 
-**Kunal [@kyadwadkar]** : Another popular book has been [this one](https://goo.gl/UErJAX). The book has good medium/hard difficultly level problems.
+## **Interview preparation is a must**
+**Maxime [@m_leclerc]** : Udacity's Technical Interview is great and gives unlimited credits to practice interviews on [pramp.com](pramp.com). In addition, you get additional ML interview videos in the MLND. For me the book [Programming Interviews Exposed: Secrets to Landing Your Next Job](http://amazon.com/dp/B008SGNJOW) got me most of my jobs. It's a good complement to Udacity's material and walks you through from day 1 writing your resume all the way to negotiating your salary when you get an offer. I think that if you're going to do any coding in your job even if you apply for a ML position it's better to be prepared for coding interviews.
+
+**Kunal [@kyadwadkar]** : Another popular book has been [Cracking the Code](https://goo.gl/UErJAX). The book has good medium/hard difficultly level problems.
