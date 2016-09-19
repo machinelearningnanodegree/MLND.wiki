@@ -18,6 +18,8 @@ Questions are asked by **you** (students) and answered by students with professi
 
 **Kunal [@kyadwadkar]** : Another popular book has been [Cracking the Coding Interview](https://goo.gl/UErJAX). The book has good medium/hard difficultly level problems. I think Gayle (the author) has a related site [CareerCup](www.careercup.com) has crowdsourced information on real questions asked (though take those and the solutions with a grain of salt), and a site which conducts mock interviews (I personally have never used it, so cannot comment on its usefulness). Other resources I've found useful is [InterviewCake](www.interviewcake.com) which I've used mainly for design interview preparation and [The Algorithm Design Handbook](https://goo.gl/oHrnkO) to brush up on your algorithms.
 
+**Gilad [@giladgressel]**: Another good practice site [leetcode](https://leetcode.com/)
+
 ##Q: Do you think that by finishing the Machine Learning Nanodegree (MLND) the student will be fully prepared for the job?
 
 **Gilad [@giladgressel]**:  No, honestly I don't.  But - I also don't think a student with a PHD would be fully prepared for the job either.  I don't believe that school educates you for how to do a job, schools teach you the _skills_ that you need to learn how to do your job.  Any job that you start will have a learning curve, and you will have to learn at the job.  Definitely prior experiences will help and guide this, but you will still have to learn at that job.
