@@ -12,21 +12,21 @@ If you have a resource you would like to share with the group, bring it to the a
 ## Textbooks and Links
 ### Nanodegree Links
 #### Supervised Learning
-[*Decision Trees (ID3)*](https://storage.googleapis.com/supplemental_media/udacityu/5414400946/ID3%20Algorithm%20for%20Decision%20Trees.pdf)
-[*Neural Networks*](https://storage.googleapis.com/supplemental_media/udacityu/5452470513/Neural%20Networks.pdf)
-[*Gradient Descent*](https://storage.googleapis.com/supplemental_media/udacityu/5452470513/Gradient%20Descent.pdf)
-[*Intro to Boosting*](https://storage.googleapis.com/supplemental_media/udacityu/5435300514/Intro%20to%20Boosting.pdf)
-[*Kernel Methods and SVMs*](https://storage.googleapis.com/supplemental_media/udacityu/5422370632/Kernel_Methods_and_SVMs.pdf)
-[*Instance-based Learning*](https://storage.googleapis.com/supplemental_media/udacityu/5396240646/Instance%20Based%20Learning.pdf)
-[*PAC Learning*](https://storage.googleapis.com/supplemental_media/udacityu/383498973/PAC%20Learning.pdf)
-[*VC Dimensions*](https://storage.googleapis.com/supplemental_media/udacityu/417758568/VC%20Dimensions%20Review.pdf)
-[*Bayesian Learning*](https://storage.googleapis.com/supplemental_media/udacityu/5462070314/Bayesian%20Learning.pdf)
-[*Bayesian Inference*](https://storage.googleapis.com/supplemental_media/udacityu/5473478841/Bayesian%20Inference.pdf)
+- [*Decision Trees (ID3)*](https://storage.googleapis.com/supplemental_media/udacityu/5414400946/ID3%20Algorithm%20for%20Decision%20Trees.pdf)
+- [*Neural Networks*](https://storage.googleapis.com/supplemental_media/udacityu/5452470513/Neural%20Networks.pdf)
+- [*Gradient Descent*](https://storage.googleapis.com/supplemental_media/udacityu/5452470513/Gradient%20Descent.pdf)
+- [*Intro to Boosting*](https://storage.googleapis.com/supplemental_media/udacityu/5435300514/Intro%20to%20Boosting.pdf)
+- [*Kernel Methods and SVMs*](https://storage.googleapis.com/supplemental_media/udacityu/5422370632/Kernel_Methods_and_SVMs.pdf)
+- [*Instance-based Learning*](https://storage.googleapis.com/supplemental_media/udacityu/5396240646/Instance%20Based%20Learning.pdf)
+- [*PAC Learning*](https://storage.googleapis.com/supplemental_media/udacityu/383498973/PAC%20Learning.pdf)
+- [*VC Dimensions*](https://storage.googleapis.com/supplemental_media/udacityu/417758568/VC%20Dimensions%20Review.pdf)
+- [*Bayesian Learning*](https://storage.googleapis.com/supplemental_media/udacityu/5462070314/Bayesian%20Learning.pdf)
+- [*Bayesian Inference*](https://storage.googleapis.com/supplemental_media/udacityu/5473478841/Bayesian%20Inference.pdf)
 
 #### Unsupervised Learning
-[*Surveying Dimensionality Reduction Techniques*](http://computation.llnl.gov/casc/sapphire/pubs/148494.pdf)
-[*PCA*](http://www.cs.princeton.edu/picasso/mats/PCA-Tutorial-Intuition_jp.pdf)
-[*ICA*](http://mlsp.cs.cmu.edu/courses/fall2012/lectures/ICA_Hyvarinen.pdf)
+- [*Surveying Dimensionality Reduction Techniques*](http://computation.llnl.gov/casc/sapphire/pubs/148494.pdf)
+- [*PCA*](http://www.cs.princeton.edu/picasso/mats/PCA-Tutorial-Intuition_jp.pdf)
+- [*ICA*](http://mlsp.cs.cmu.edu/courses/fall2012/lectures/ICA_Hyvarinen.pdf)
 
 ### Machine Learning
 - [*Deep Learning*](http://www.deeplearningbook.org/), Ian Goodfellow and Yoshua Bengio and Aaron Courville
