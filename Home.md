@@ -13,7 +13,7 @@ The Team Admins are:
 - Joshua (@joshuacook)
 - David (@dtimm)
 
-Please understand we are mostly Alumni, but we see ourselves as students just like you! 
+Please understand we are mostly alumni, but we see ourselves as students just like you! 
 
 If you have any questions, comments or concerns about Slack team, or just about how something works feel free to ping us either individually or in `#to_admin`, one of us is active almost 24/7
 
