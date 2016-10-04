@@ -23,4 +23,3 @@ Some Slack tips:
 - Make sure to set your notifications, slack allows great customization, you can set notifications by specific words, and by specific channels.
 - You can `@mention` someone and it will notify them.  Please do not use the `@channel` notification.
 
-[Here](https://docs.google.com/document/d/1leih0E5mq0tpgKHClgChv-Hr0Xm0sitW25gzuc1VCdY/edit?usp=drivesdk) are some cool machine learning ideas that anyone can pick up. And once you've decided, add it to [our list](https://docs.google.com/spreadsheets/d/1KI8Wf0eaoNCzVd7r1MkQb5hg5rbMTXm5kNdwCh1l7Yc/edit#gid=0).
