@@ -1,7 +1,8 @@
-Excellent Material on how to [organize your data-science project](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424)
-
 ## To Contribute Resources
 If you have a resource you would like to share with the group, bring it to the attention of the Slack admins in `#to_admin`, and we'll add it to our list for everyone to see.
+
+## How to organize your Data Science Projects (Folder structure)
+Excellent Material on how to [organize your data-science project](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424)
 
 ## Sites
 - [Chris Olah](http://colah.github.io/)
