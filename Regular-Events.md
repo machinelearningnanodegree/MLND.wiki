@@ -6,7 +6,7 @@ Every week or two, we organize a reading of a ML article.  The article is sugges
  
 **We just finished reading : https://medium.com/@aliciatweet/overcoming-impostor-syndrome-bdae04e46ec5#.w1n428gyd**
 
-**We are now going to be reading : **
+**We are now going to be reading :**
 
 We currently have no papers on the docket, please step up in #MLreads if you have the time to organize a reading!
 
