@@ -9,7 +9,7 @@ These are all things we strongly believe in and hope you do too.
 - Please do not give out code related to projects as this violates Udacity's honor code.
 
 ## Slack Etiquette
-- If you have a question, ask!  It's O.K. to ask without painstaking research (although you should make some effort), but be prepared for all kinds of answers.  We might direct you to read more, or a heated discussion will ensue, one never knows.
+- If you have a question, **ask!**  The caveat is that you should have made _some_ effort to research your problem before asking for help.  
 - If you are unsure if you want to ask someone a specific question, use the @member method to ask a person a direct question in the appropriate channel.  We prefer members to use @member method vs direct messaging because this encourages community participation. Community takes public participation, so please consider braving the waters, we won’t bite!
 - Direct Messaging is available and should be used for private information or purely personal conversation.
 - Do not use the @channel tag.  It notifies everyone, and it’s never appropriate.  Unfortunately we cannot disable this
