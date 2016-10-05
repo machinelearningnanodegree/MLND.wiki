@@ -11,7 +11,7 @@ These are all things we strongly believe in and hope you do too.
 ## Slack Etiquette
 - Direct Messaging is available, but we really like the community space, so please consider if your conversation could be public in #general, we’d love to join in and discuss! Community takes public participation, so please consider braving the waters, we won’t bite!
 - Do not use the @channel tag.  It notifies everyone, and it’s never appropriate.  Unfortunately we cannot disable this
-- Using @here is totally ok
+- Using @here is totally ok, as long as you have a relevant announcment or important question. Please use good judgement, @here _does_ notify people who are currently signed into slack 
 - Please keep discussions in the correct channels.  This may seem a little strange at first, having two simultaneous conversations with the same people in two separate channels, but the reality is that it helps people’s ideas be heard.  The chat moves quickly, if we have multiple topics in one channel, it’s very difficult to discuss anything
 - If you are discussing something, and someone suggests you move to one of the other channels, it’s probably a good idea, don't worry most of the time we all follow each other into other channels.
 - Please refrain from using any swear or cuss words.
