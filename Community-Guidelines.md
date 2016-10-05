@@ -1,6 +1,6 @@
 # Community Guidelines
 
-Thanks for stopping by to read these guidelines.  We wrote these in order to come together and agree upon a set of community values so that we can grow together as a team and have loads of fun.
+Thanks for stopping by to read these guidelines.  We wrote these in order to come together and agree upon a set of community values so that we can grow together as a team, have meaningful discussions about Machine Learning and still allow room for having loads of fun.
 
 These are all things we strongly believe in and hope you do too.
 
