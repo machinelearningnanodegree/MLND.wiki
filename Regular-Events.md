@@ -6,11 +6,10 @@ Every week or two, we organize a reading of a ML article.  The article is sugges
  
 **We just finished reading : https://medium.com/@aliciatweet/overcoming-impostor-syndrome-bdae04e46ec5#.w1n428gyd**
 
-**We are now going to be reading : http://jan.stanford.edu/pubs/SocherKarpathyLeManningNg_TACL2013.pdf**
-The upcoming MLreads discussion will be led by our very own **Maxime Leclerc**
+**We are now going to be reading : **
 
-We have an open [Doodle poll](http://doodle.com/poll/dpfv9hp2htgs7u5u) for the best time to have our meetup!
-Please vote now!  The Poll will close Thursday evening.
+We currently have no papers on the docket, please step up in #MLreads if you have the time to organize a reading!
+
 
 
 ## Linear Algebra Math Class
