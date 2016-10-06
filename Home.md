@@ -11,7 +11,8 @@ The Team Admins are:
 - Bharat (@param.bharat)
 - Gilad (@giladgressel)
 - Joshua (@joshuacook)
-- David (@dtimm)
+- Mikel (@anokas)
+- Matt  (@mattzhou)
 
 Please understand we are mostly alumni, but we see ourselves as students just like you! 
 
