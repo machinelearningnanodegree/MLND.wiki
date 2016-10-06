@@ -6,10 +6,14 @@
 - We have a fair amount of channels. Join the ones you are interested in. Every channel has a purpose and description. If you think we need a new channel, please request it in #to_admin
 
 
-### Default Channels
+### Base Channels
 
 - `#announcements`
     - Reserved for official announcements from Udacity and student admins. Only Udacity and student admins can post here
+- `#careers`
+    - For discussion about resumes, interviews, and jobs
+- `#code`
+    - Primarily for getting help with bugs in your code that have you stuck, but also a good place to discuss code practices and general questions about programming
 - `#experience-feedback`
     - Share with Udacity your experience in the program and provide helpful feedback which can be used to improve the content and projects! Udacity staff will monitor this channel, so please be professional!
 - `#first-week-experience`
@@ -34,10 +38,6 @@
     - A place for non-work-related flimflam, faffing, hodge-podge or jibber-jabber you'd prefer to keep out of more focused work-related channels
 
 ## Extras
-- `#careers`
-    - For discussion about resumes, interviews, and jobs
-- `#code`
-    - Primarily for getting help with bugs in your code that have you stuck, but also a good place to discuss code practices and general questions about programming
 - `#datawrangling`
     - For discussion of the most time consuming of data science / machine learning tasks: cleaning and structuring data
 - `#ideas`
