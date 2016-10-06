@@ -24,35 +24,5 @@ These are all things we strongly believe in and hope you do too.
 - Should you at any time use the term **optimize** or any of it's variants, be sure to enclose it in asterisks\*, so it is bolded. You'll feel like part of the gang in no time!
 - Should the need arise (as it so often does) to say something sarcastic, use official sarcasm punctuation `~.` for dry sarcasm. `~!` for enthusiastic sarcasm. And `~?` for sarcastic/rhetorical questions
 
-
-## Channels
-- We have a fair amount of channels.  Join the ones you are interested in. Every channel has a purpose and description. If you think we need a new channel, suggest it in #general; if there is a good response, you should request it in \#to_admin
-- \#ask_udacity is for any curious questions you have for Udacity staff, but please keep in mind that they are here almost purely as observers, questions requiring official response should be directed to either the forums or machine-support@udacity.com
-- We do not have channels specific to the projects!  This is on purpose. The idea is that we don’t want to encourage “how do I do x, y or z”, we prefer to talk about theory, ideas and techniques.  It is totally OK to ask project specific questions in appropriate theory channels (supervised, unsupervised, reinforcement learning), we just don’t want to focus solely on the projects in our conversations
-- There is a \#beginners channel, we encourage everyone to participate there, but the conversation should be initiated by those with questions
-- If you ask a question in a channel but aren’t getting a response, make sure that there are people in the channel.  It’s ok to `@mention` someone if you’d like to ask them to the join the channel to help with the discussion (@mention will automatically invite them into the channel).  If you are still stuck and not getting help, try #general, but be prepared for others to tell you “sorry, I don’t have time”, or “I don’t know”
-
-### Channel List
-- `#Algorithms`
-    - This channel is for discussion of algorithms, how they work, what they do, and when to use them
-- `#CodeBugs`
-    - When your code doesn't work and you can't figure out why, ask it here
-- `#DataWrangling`
-    - Once you get to your capstone you'll have to clean and arrange your data, this channel is for all such questions and information
-- `#MLReads`
-    - This channel is full of little readable goodies about Machine Learning, consisting of articles, books, and some courses
-- `#Careers`
-    - Interviews, resumes, and job oppurtunities, post about it here
-- `#Improve_MLND`
-    - This channel is monitored by the course managers, if there's something that needs improvement in the MLND, discuss it here, we're good listeners
-- `#Ideas`
-    - Just had that idea that will change the world? Shoot a message into this channel and discuss away
-- `#Reinforcement-Learning`
-    - Discussion about reinforcement learning, including, but not limited to, Project 4
-- `#To_Admins`
-    - Questions comments and concerns, addressed to the student run team slack
-- `#To_Udacity`
-    - To ask specific questions about the MLND  program or questions about Udacity. This channel should not be used for content or project-related discussion.
-
 **BE NICE!**
 Really.
