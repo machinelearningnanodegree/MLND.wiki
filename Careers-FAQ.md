@@ -2,6 +2,8 @@
 
 Questions are asked by **you** (students) and answered by students with professional work experience
 
+Want to add your experience? : You can make a pull request [here](https://github.com/machinelearningnanodegree/MLND/blob/master/careers.md)
+
 ##Q: What's to know about finding a job?
 
 **Gilad [@giladgressel]** : Finding a job is a multi-faceted process.  There are a number of steps involved
