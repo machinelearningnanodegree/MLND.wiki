@@ -1,6 +1,6 @@
 # Welcome!
 
-Hi there! It looks like you're new here. This document is meant to act as a comprehensive tour of our team, so you can jump right in with everyone right away.
+This document is meant to act as a comprehensive tour of our team, so you can jump right in with everyone right away.
 
 Please have a look at our [community guidelines](https://github.com/machinelearningnanodegree/MLND/wiki/Community-Guidelines) when you have a chance.
 Also have a look at the [tips and tricks](https://github.com/machinelearningnanodegree/MLND/wiki/Tips-and-Tricks) compiled by previous students.
