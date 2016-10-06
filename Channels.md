@@ -2,9 +2,8 @@
 
 ## Notes
 
-- We do not have channels specific to the projects! This is on purpose. The idea is that we don’t want to encourage “how do I do x, y or z”, we prefer to talk about theory, ideas and techniques. It is totally OK to ask project specific questions in appropriate theory channels (supervised, unsupervised, reinforcement learning), we just don’t want to focus solely on the projects in our conversations
+- We do not have channels specific to the projects! The goal of this decision is to encourage broad discussion on theories, topics and ideas. It is totally OK to ask project specific questions in appropriate theory channels (supervised, unsupervised, reinforcement learning), we just don’t want to focus solely on the projects in our conversations.
 - We have a fair amount of channels. Join the ones you are interested in. Every channel has a purpose and description. If you think we need a new channel, please request it in #to_admin
-
 
 ### Base Channels
 
