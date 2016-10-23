@@ -20,6 +20,14 @@ These are all things we strongly believe in and hope you do too.
 
 ### A few things to consider
 - Everyone in the MLND comes from different backgrounds, education, family (married, kids, single, student, retired), so please don’t make assumptions about others and be kind and respectful to everyone
+- **Please keep in mind that our words are not always read the way we intend them to be.
+example:
+"It's perfectly obvious that model validation is the most important step"
+This sentence creates a situation in which your opinion (it is an opinion) is being stated as a fact.
+
+A better way to express this, would be: 
+“It is my opinion that model validation is one of the most important parts of any system” 
+This allows for the possibility that you’re wrong, without implying that anyone who disagrees must be ignorant.**
 - Disagreeing is OK! And in fact it’s encouraged. We want productive discussions so we can all learn and get different perspectives. Just be polite and respectful
 - Should you at any time use the term **optimize** or any of it's variants, be sure to enclose it in asterisks\*, so it is bolded. You'll feel like part of the gang in no time!
 - Should the need arise (as it so often does) to say something sarcastic, use official sarcasm punctuation `~.` for dry sarcasm. `~!` for enthusiastic sarcasm. And `~?` for sarcastic/rhetorical questions
