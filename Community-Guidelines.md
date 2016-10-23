@@ -24,7 +24,6 @@ These are all things we strongly believe in and hope you do too.
 example:
 "It's perfectly obvious that model validation is the most important step"
 This sentence creates a situation in which your opinion (it is an opinion) is being stated as a fact.
-
 A better way to express this, would be: 
 “It is my opinion that model validation is one of the most important parts of any system” 
 This allows for the possibility that you’re wrong, without implying that anyone who disagrees must be ignorant.**
