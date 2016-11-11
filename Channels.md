@@ -9,6 +9,8 @@
 
 - `#announcements`
     - Reserved for official announcements from Udacity and student admins. Only Udacity and student admins can post here
+- `#ask-alumni`
+    - Ask recent graduates and alumni about their experiences in the program!
 - `#careers`
     - For discussion about resumes, interviews, and jobs
 - `#code`
