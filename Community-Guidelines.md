@@ -12,8 +12,6 @@ These are all things we strongly believe in and hope you do too.
 - If you have a question, **ask!**  The caveat is that you should have made _some_ effort to research your problem before asking for help.  
 - **When you want to ask someone a specific question, use the @member method to ask the person a direct question in the appropriate channel.**  We prefer members to use @member method vs direct messaging because this encourages community participation.  Your question will often spark a public conversation that is beneficial to everyone involved.
 - Direct Messaging should only be used for private information or purely personal conversation.
-- Do not use the @channel tag.  It notifies everyone, and it’s never appropriate.  Unfortunately we cannot disable this
-- Using @here is totally ok, as long as you have a relevant announcement or important question. Please use good judgement, @here _does_ notify people who are currently signed into slack 
 - Please keep discussions in the correct channels.  This may seem a little strange at first, having two simultaneous conversations with the same people in two separate channels, but the reality is that it helps people’s ideas be heard.  The chat moves quickly, if we have multiple topics in one channel, it’s very difficult to discuss anything
 - If you are discussing something, and someone suggests you move to one of the other channels, it’s probably a good idea, don't worry most of the time we all follow each other into other channels.
 - Please refrain from using any swear or cuss words.
