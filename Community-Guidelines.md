@@ -7,6 +7,7 @@ These are all things we strongly believe in and hope you do too.
 ## We are a community of learners
 - If someone asks for help, _teach them to fish_.   The person should have already watched the video, and Googled a bit, so assume they’ve tried and are stuck.  You can start by saying, “tell me what you do understand, and at what part you’re getting stuck.”  Then work from there
 - Please do not give out code related to projects as this violates Udacity's honor code.
+- Please refrain from posting links to resources that have been "cracked" or otherwise altered in a way that allows them to be used outside of their intended purpose, or circumnavigates legal barriers or agreements
 
 ## Slack Etiquette
 - If you have a question, **ask!**  The caveat is that you should have made _some_ effort to research your problem before asking for help.  
