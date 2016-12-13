@@ -15,6 +15,7 @@ The Team Admins are:
 - Mikel (@anokas)
 - Thomas (@tmhughes)
 - Mikael (@mikael)
+- Chris (@chrisl)
 
 
 Please understand we are mostly alumni, but we see ourselves as students just like you! 
