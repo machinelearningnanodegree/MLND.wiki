@@ -39,16 +39,23 @@
     - A place for non-work-related flimflam, faffing, hodge-podge or jibber-jabber you'd prefer to keep out of more focused work-related channels
 
 ## Extras
+
 - `#datawrangling`
     - For discussion of the most time consuming of data science / machine learning tasks: cleaning and structuring data
+- `#hardware`
+    - What rig?  What GPU?  How much ram?  You name it, we'll talk about it.
 - `#ideas`
     - Have an idea for a cool new project or real-world application of machine learning and AI? Share it with us here and start a discussion!
+- `#kaggle`
+    - Discuss kaggle competitions and form teams.
 - `#math`
     - As machine learning people, we all have an interest in math; discuss mathematical topics that lie outside the scope of the Nanodegree here
 - `#mit_1806`
     - Started by fellow student Joshua Cook, a group of Nanodegree students have been working through the MIT OCW course in Linear Algebra by Gilbert Strang, called 18.06; this channel is for discussion amongst this group, which all are welcome to join
 - `#ml-reads`
     - A place to post and discuss any interesting articles, papers, books, etc. related to machine learning and AI
+- `#nlp`
+    - All things Natural Language Processing, may have some overlap with deep learning (recurrent neural networks), feel free to discuss DL bits in either channel.
 - `#to_admin`
     - For questions, comments, concerns addressed to the student admins of the Slack team
 - `#visualization`
