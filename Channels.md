@@ -42,6 +42,8 @@
 
 - `#datawrangling`
     - For discussion of the most time consuming of data science / machine learning tasks: cleaning and structuring data
+- `#deploy`
+    - Discuss how to make your ML project usable by other people.  Mostly web-related discussion here, but anything that fits the word `#deploy` is really OK.
 - `#hardware`
     - What rig?  What GPU?  How much ram?  You name it, we'll talk about it.
 - `#ideas`
