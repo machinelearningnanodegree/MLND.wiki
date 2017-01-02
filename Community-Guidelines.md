@@ -10,7 +10,8 @@ These are all things we strongly believe in and hope you do too.
 - Please refrain from posting links to resources that have been "cracked" or otherwise altered in a way that allows them to be used outside of their intended purpose, or circumnavigates legal barriers or agreements
 
 ## Slack Etiquette
-- If you have a question, **ask!**  The caveat is that you should have made _some_ effort to research your problem before asking for help.  
+- If you have a question, **ask!**  The caveat is that you should have made _some_ effort to research your problem before asking for help.
+- Double posting (posting the same question in different channels) is **not cool**.  If you aren't sure which channel to post, you can ask in #to_admin or #general.
 - **When you want to ask someone a specific question, use the @member method to ask the person a direct question in the appropriate channel.**  We prefer members to use @member method vs direct messaging because this encourages community participation.  Your question will often spark a public conversation that is beneficial to everyone involved.
 - Direct Messaging should only be used for private information or purely personal conversation.
 - Please keep discussions in the correct channels.  This may seem a little strange at first, having two simultaneous conversations with the same people in two separate channels, but the reality is that it helps people’s ideas be heard.  The chat moves quickly, if we have multiple topics in one channel, it’s very difficult to discuss anything
