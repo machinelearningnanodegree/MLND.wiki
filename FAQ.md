@@ -78,7 +78,7 @@ As long time members of the MLND community, we have seen the same questions repe
 
     There are no penalties, the deadlines are just suggestions.  You can do one project a year and still graduate.
     
-* **How do we schedule 1-1's ? **
+* **How do we schedule 1-1's ?**
     https://calendly.com/mlnd-1-1
     
 ## Bugs or Feedback
