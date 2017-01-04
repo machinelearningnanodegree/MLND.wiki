@@ -36,8 +36,8 @@ As long time members of the MLND community, we have seen the same questions repe
  * **What prior knowledge should I have?**
 
     Mathematically, differential calculus and linear algebra are a great foundation to have, particularly for understanding deep learning. But that said, there are numerous examples of students that have gone through this program successfully without any real mathematical background. The important thing isn't that you understand every detail of every algorithm, but that you know when and where to apply them, and how to give them data that they can learn from. So, a strong mathematical background will help you with the theoretical material a lot, but you can do just as well without it.
-    
-* **My math isn't very good, will I be ok?**
+
+ * **My math isn't very good, will I be ok?**
  
     It will certainly make things more difficult, but one of the student admins @geekman2 finished the course having finished only Algebra 1.  As long as your _logic_ and work ethic are good, you can succeed.
 
