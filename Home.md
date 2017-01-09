@@ -35,5 +35,5 @@ Some Slack tips:
 - You can write single-line code in a message by wrapping it in backticks \` , and multi-line code with three, like this \```
 - Snippets, which can be created by hitting the plus sign on the left, are for large code blocks
 - Make sure to set your notifications, slack allows great customization, you can set notifications by specific words, and by specific channels.
-- You can `@mention` someone and it will notify them.  Please do not use the `@channel` notification.
+- You can `@mention` someone and it will notify them.
 
