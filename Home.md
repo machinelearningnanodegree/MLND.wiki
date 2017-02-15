@@ -10,11 +10,8 @@ The Team Admins are:
 - Nash (@nash)
 - Bharat (@param.bharat)
 - Gilad (@giladgressel)
-- Joshua (@joshuacook)
 - Matt  (@mattzhou)
-- Mikel (@anokas)
 - Thomas (@tmhughes)
-- Mikael (@mikael)
 - Chris (@chrisl)
 
 
