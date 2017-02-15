@@ -5,7 +5,7 @@ This document is meant to act as a comprehensive tour of our team, so you can ju
 Please have a look at our [community guidelines](https://github.com/machinelearningnanodegree/MLND/wiki/Community-Guidelines) when you have a chance.
 Also have a look at the [tips and tricks](https://github.com/machinelearningnanodegree/MLND/wiki/Tips-and-Tricks) compiled by previous students.
 
-The Team Admins are:
+The Current **Active** Team Admins are:
 - Devon (@geekman2)
 - Nash (@nash)
 - Gilad (@giladgressel)
