@@ -8,7 +8,6 @@ Also have a look at the [tips and tricks](https://github.com/machinelearningnano
 The Team Admins are:
 - Devon (@geekman2)
 - Nash (@nash)
-- Bharat (@param.bharat)
 - Gilad (@giladgressel)
 - Matt  (@mattzhou)
 - Thomas (@tmhughes)
