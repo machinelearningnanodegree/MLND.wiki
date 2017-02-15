@@ -36,3 +36,9 @@ This allows for the possibility that you’re wrong, without implying that anyon
 - Make sure to set your notifications, slack allows great customization, you can set notifications by specific words, and by specific channels.
 - You can `@mention` someone and it will notify them.
 
+
+### **Inactive** Admins:
+- Mikel (@anokas)
+- Josh (@joshuacook)
+- Mikael (@Mikael)
+- Bharat (@param.bharat)
