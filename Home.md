@@ -12,6 +12,8 @@ Also have a look at the [tips and tricks](https://github.com/machinelearningnano
 - Matt  (@mattzhou)
 - Thomas (@tmhughes)
 - Chris (@chrisl)
+- Jon   (@solinvicta)
+- Alex (@axlbert)
 
 
 Please understand we are mostly alumni, but we see ourselves as students just like you! 
