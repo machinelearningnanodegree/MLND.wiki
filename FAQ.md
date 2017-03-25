@@ -24,7 +24,7 @@ As long time members of the MLND community, we have seen the same questions repe
  
  * **What do I need to do to graduate?**
 
-    Complete and meet specifications on all required projects (P1-Boston, P2-Charity ML, P3-Customer Segments, P4-SmartCab, P5-Digit-Recognition, Capstone Proposal, Capstone), and proceed through the graduation process. The optional projects are, well, optional, and it's not required that you watch every lecture video.
+    Complete and meet specifications on all required projects (P1-Boston, P2-Charity ML, P3-Customer Segments, P4-SmartCab, P5-Deep Learning, Capstone Proposal, Capstone), and proceed through the graduation process. The optional projects are, well, optional, and it's not required that you watch every lecture video.
 
  * **How long does this program take?**
 
