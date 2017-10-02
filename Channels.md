@@ -40,6 +40,8 @@
 
 ## Extras
 
+- `#bigdata`
+    - For discussion of the unique problems that come with data too large to fit into memory on a single machine.  Also includes discussions of Hadoop and Spark.
 - `#datawrangling`
     - For discussion of the most time consuming of data science / machine learning tasks: cleaning and structuring data
 - `#deploy`
