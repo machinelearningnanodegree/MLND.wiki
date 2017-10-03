@@ -9,8 +9,6 @@
 
 - `#announcements`
     - Reserved for official announcements from Udacity and student admins. Only Udacity and student admins can post here
-- `#ask-alumni`
-    - Ask recent graduates and alumni about their experiences in the program!
 - `#careers`
     - For discussion about resumes, interviews, and jobs
 - `#code`
@@ -64,6 +62,10 @@
     - For questions, comments, concerns addressed to the student admins of the Slack team
 - `#visualization`
     - To discuss and get feedback on your visualizations
+
+### Archived Channels
+- `#ask-alumni`
+    - *Archived*: Ask recent graduates and alumni about their experiences in the program!
 
 ### Final Note:
 - If you ask a question in a channel but aren’t getting a response, make sure that there are people in the channel. It’s ok to @mention someone if you’d like to ask them to the join the channel to help with the discussion (@mention will automatically invite them into the channel). If you are still stuck and not getting help, try #general, but be prepared for others to tell you “sorry, I don’t have time”, or “I don’t know”
