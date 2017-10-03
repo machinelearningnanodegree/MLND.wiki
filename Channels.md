@@ -36,7 +36,7 @@
 - `#random`
     - A place for non-work-related flimflam, faffing, hodge-podge or jibber-jabber you'd prefer to keep out of more focused work-related channels
 
-## Extras
+### Extras
 
 - `#bigdata`
     - For discussion of the unique problems that come with data too large to fit into memory on a single machine.  Also includes discussions of Hadoop and Spark.
