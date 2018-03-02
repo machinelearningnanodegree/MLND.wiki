@@ -31,6 +31,23 @@ This allows for the possibility that you’re wrong, without implying that anyon
 - Should you at any time use the term **optimize** or any of it's variants, be sure to enclose it in asterisks\*, so it is bolded. You'll feel like part of the gang in no time!
 - Should the need arise (as it so often does) to say something sarcastic, use official sarcasm punctuation `~.` for dry sarcasm. `~!` for enthusiastic sarcasm. And `~?` for sarcastic/rhetorical questions
 
+Your experience in the Nanodegree program and community should be an engaging, fulfilling, and positive one. As such, we have outlined the following system for reporting behavior that does not live up to Udacity’s standards, so it can quickly be addressed by our staff.
+
+All reports of suspected violations to the Terms of Service (https://www.udacity.com/legal/terms-of-service), Community Code of Conduct or Honor Code (https://www.udacity.com/legal/community-guidelines) should be submitted to report@udacity.com and will be reviewed. If you witness or are experiencing any violations of our policies please get in touch with us. Below prohibited actions as set forth on our Community Code of Conduct:
+
+• *Harassment:* Inappropriate, harassing, abusive, discriminatory, derogatory or violent comments or conduct.
+• *Discrimination:* Offensive comments related to gender or gender identity, sexual orientation, race, ethnicity, religion, national origin, disability or disease
+• *Distributing inappropriate content:* Use of sexual, violent, graphic, or derogatory images
+• *Bullying:* Deliberate intimidation, threats of violence or violent language directed against another person
+• *Sexual harassment:* Unwelcome sexual attention
+• *Defamation:* Obscene, fraudulent, indecent, or libelous acts that defame, abuse, harass, discriminate against or threaten others
+• *Plagiarism:* will not cheat on any homework assignment, projects or exams for the Online Courses and, specifically, will not plagiarize materials created by others
+• *Self-injury or Suicide:* We do not encourage community postings in Slack or Forums related to self-injury or suicide. If you or someone you know is exhibiting signs of self-injury or suicide, find help at the Suicide Prevention Lifeline (https://suicidepreventionlifeline.org/) in the U.S. and Befrienders.org (https://www.befrienders.org/) globally.
+
+When a potential violation is brought to our attention, we will make every effort to investigate the case thoroughly and make a decision that is fair to all parties.
+
+Thank you,
+The Udacity Team
 
 # TL:DR
 **BE NICE!**
