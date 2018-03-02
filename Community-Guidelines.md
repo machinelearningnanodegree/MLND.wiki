@@ -31,6 +31,11 @@ This allows for the possibility that you’re wrong, without implying that anyon
 - Should you at any time use the term **optimize** or any of it's variants, be sure to enclose it in asterisks\*, so it is bolded. You'll feel like part of the gang in no time!
 - Should the need arise (as it so often does) to say something sarcastic, use official sarcasm punctuation `~.` for dry sarcasm. `~!` for enthusiastic sarcasm. And `~?` for sarcastic/rhetorical questions
 
+# TL:DR
+**BE NICE!**
+
+## Udacity Community Guidelines
+
 Your experience in the Nanodegree program and community should be an engaging, fulfilling, and positive one. As such, we have outlined the following system for reporting behavior that does not live up to Udacity’s standards, so it can quickly be addressed by our staff.
 
 All reports of suspected violations to the Terms of Service (https://www.udacity.com/legal/terms-of-service), Community Code of Conduct or Honor Code (https://www.udacity.com/legal/community-guidelines) should be submitted to report@udacity.com and will be reviewed. If you witness or are experiencing any violations of our policies please get in touch with us. Below prohibited actions as set forth on our Community Code of Conduct:
@@ -48,6 +53,3 @@ When a potential violation is brought to our attention, we will make every effor
 
 Thank you,
 The Udacity Team
-
-# TL:DR
-**BE NICE!**
